@@ -89,6 +89,17 @@
   </tr>
 </table>
 
+## 🔍 Perbandingan Layanan Cek Plagiasi
+
+Berikut ringkasan perbedaan logis dari beberapa aplikasi cek plagiasi populer:
+
+- **Turnitin**: fokus akademik dengan database jurnal, tesis, dan publikasi kampus; biasanya terintegrasi dengan institusi dan memiliki kebijakan akses yang ketat.
+- **Plagiarism Checker**: nama generik untuk layanan web publik; umumnya menekankan kemudahan pakai, cakupan web umum, dan hasil cepat tanpa integrasi institusi.
+- **Ini Check**: umumnya dipakai untuk pengecekan sederhana dengan batasan panjang teks; lebih cocok untuk kebutuhan ringan dibanding audit akademik formal.
+- **Plagramme**: menonjolkan laporan visual dan metadata sumber; sering dipakai untuk kebutuhan UX-friendly dan pelacakan sumber secara ringkas.
+
+Intinya, perbedaan utama ada pada **cakupan basis data**, **target pengguna**, **kedalaman laporan**, dan **model akses** (institusi vs publik).
+
 ## 📦 Install
 
 **Install from source** (latest features, recommended for development)
