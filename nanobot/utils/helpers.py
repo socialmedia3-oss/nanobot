@@ -60,7 +60,8 @@ def safe_filename(name: str) -> str:
     unsafe = '<>:"/\\|?*'
     for char in unsafe:
         name = name.replace(char, "_")
-    return name.strip()
+    cleaned = name.strip()
+    return cleaned or "untitled"
 
 
 def parse_session_key(key: str) -> tuple[str, str]:
