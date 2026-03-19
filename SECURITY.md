@@ -119,6 +119,16 @@ npm audit
 npm audit fix
 ```
 
+### 7. Database Data Security
+
+**Recommended safeguards:**
+- Use TLS for all database connections and enable encryption at rest.
+- Enforce least-privilege access with role-based permissions per service.
+- Store credentials in a secrets manager and rotate them regularly.
+- Validate inputs and use parameterized queries to prevent injection.
+- Enable audit logs, monitor access anomalies, and alert on failures.
+- Back up data with tested restore procedures and restricted access.
+
 **Important Notes:**
 - Keep `litellm` updated to the latest version for security fixes
 - We've updated `ws` to `>=8.17.1` to fix DoS vulnerability
