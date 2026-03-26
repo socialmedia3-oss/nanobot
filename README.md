@@ -58,6 +58,10 @@
 
 ⚡️ **Lightning Fast**: Minimal footprint means faster startup, lower resource usage, and quicker iterations.
 
+## Manfaat Olahraga
+
+Olahraga adalah bagian penting dari kehidupan yang sehat bagi setiap orang, lebih dari sekedar olahraga. Perannya melampaui olahraga; itu mencakup kesehatan mental, sosial, dan ketahanan bangsa. Secara biologis, aktivitas fisik yang teratur dan terencana membantu berbagai sistem organ tubuh bekerja dengan lebih baik. Salah satu efek paling signifikan adalah penguatan sistem imun, yang berfungsi sebagai pertahanan alami tubuh. Sistem imun yang kuat melindungi orang dari berbagai patogen penyebab penyakit, yang dapat menyebabkan infeksi umum dan penyakit kronis yang lebih kompleks. Olahraga memiliki banyak manfaat kesehatan yang signifikan dan kompleks. Olahraga tidak hanya memperkuat sistem kardiovaskular, meningkatkan massa otot dan kepadatan tulang, dan menjaga berat badan ideal, tetapi juga membantu mengurangi risiko penyakit degeneratif seperti diabetes tipe 2, hipertensi, penyakit jantung koroner, dan sejumlah kanker. Olahraga juga sangat penting untuk mempertahankan keseimbangan mental, melepaskan stres, mengurangi kecemasan, dan bahkan menjadi terapi non-farmakologis untuk depresi karena mengeluarkan endorfin, yang meningkatkan perasaan positif dan meningkatkan kualitas tidur.
+
 💎 **Easy-to-Use**: One-click to deploy and you're ready to go.
 
 ## 🏗️ Architecture
