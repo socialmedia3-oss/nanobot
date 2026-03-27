@@ -89,6 +89,10 @@
   </tr>
 </table>
 
+## 📘 Glossary
+
+**Money management** adalah proses mengelola uang secara terencana untuk mencapai tujuan keuangan. Ini mencakup penyusunan anggaran, pengendalian pengeluaran, perencanaan tabungan dan investasi, serta pengelolaan risiko agar keuangan tetap sehat dan berkelanjutan.
+
 ## 📦 Install
 
 **Install from source** (latest features, recommended for development)
