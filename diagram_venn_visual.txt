@@ -1,0 +1,140 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║          DIAGRAM VENN - SOAL BIMBINGAN BELAJAR UTBK              ║
+║                    Total Siswa = 40 Orang                        ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────┐
+│                     SELURUH SISWA (40)                          │
+│                                                                 │
+│    ┌──────────────────────┐      ┌──────────────────────┐      │
+│    │                      │      │                      │      │
+│    │    MATEMATIKA        │      │   BAHASA INDONESIA   │      │
+│    │   (Total: 25)        │      │     (Total: 18)      │      │
+│    │                      │      │                      │      │
+│    │  ┌────────────────┐  │  ┌─┐ │  ┌────────────────┐ │      │
+│    │  │                │  │  │ │ │  │                │ │      │
+│    │  │  HANYA         │  │  │K│ │  │    HANYA       │ │      │
+│    │  │  MATEMATIKA    │  │  │E│ │  │  BAHASA INDO   │ │      │
+│    │  │                │  │  │D│ │  │                │ │      │
+│    │  │                │  │  │U│ │  │                │ │      │
+│    │  │      15        │  │  │A│ │  │       8        │ │      │
+│    │  │     siswa      │  │  │N│ │  │     siswa      │ │      │
+│    │  │                │  │  │Y│ │  │                │ │      │
+│    │  │                │  │  │A│ │  │                │ │      │
+│    │  └────────────────┘  │  │ │ │  └────────────────┘ │      │
+│    │                      │  │1│ │                      │      │
+│    └──────────────────────┘  │0│ └──────────────────────┘      │
+│                              │ │                               │
+│                              │s│                               │
+│                              │i│                               │
+│                              │s│                               │
+│                              │w│                               │
+│                              │a│                               │
+│                              └─┘                               │
+│                                                                 │
+│                                                                 │
+│              TIDAK SUKA MATEMATIKA & B.INDONESIA                │
+│                        = 7 siswa                                │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+
+
+╔═══════════════════════════════════════════════════════════════════╗
+║                    RINGKASAN PERHITUNGAN                         ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────┐
+│ BAGIAN                           │ JUMLAH      │ KETERANGAN     │
+├──────────────────────────────────┼─────────────┼────────────────┤
+│ Hanya Matematika                 │ 15 siswa    │ 25 - 10 = 15   │
+│ Hanya Bahasa Indonesia           │  8 siswa    │ 18 - 10 = 8    │
+│ Keduanya (Irisan)                │ 10 siswa    │ Diberikan      │
+│ Tidak suka keduanya              │  7 siswa    │ 40 - 33 = 7    │
+├──────────────────────────────────┼─────────────┼────────────────┤
+│ TOTAL                            │ 40 siswa    │ ✓ Sesuai!      │
+└──────────────────────────────────┴─────────────┴────────────────┘
+
+
+╔═══════════════════════════════════════════════════════════════════╗
+║                    LANGKAH PENYELESAIAN                          ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+LANGKAH 1: Hitung siswa yang suka minimal satu pelajaran
+─────────────────────────────────────────────────────────
+Rumus: |M ∪ B| = |M| + |B| - |M ∩ B|
+
+         = 25 + 18 - 10
+         = 43 - 10
+         = 33 siswa
+
+Mengapa dikurangi 10?
+→ Siswa yang suka keduanya terhitung 2x (di Mat & B.Ind)
+→ Harus dikurangi 1x agar tidak dobel
+
+
+LANGKAH 2: Hitung siswa yang tidak suka keduanya
+─────────────────────────────────────────────────
+         = Total siswa - Siswa yang suka minimal satu
+         = 40 - 33
+         = 7 siswa
+
+
+LANGKAH 3: Verifikasi
+─────────────────────
+15 (hanya Mat) + 8 (hanya B.Ind) + 10 (keduanya) + 7 (tidak)
+= 40 ✓ BENAR!
+
+
+╔═══════════════════════════════════════════════════════════════════╗
+║                         JAWABAN FINAL                            ║
+╠═══════════════════════════════════════════════════════════════════╣
+║                                                                   ║
+║                    JAWABAN: B. 7 SISWA                           ║
+║                                                                   ║
+║                  ✅ JAWABANMU BENAR! ✅                           ║
+║                                                                   ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+
+╔═══════════════════════════════════════════════════════════════════╗
+║                  TIPS PENTING UNTUK UTBK                         ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+⚠️  JEBAKAN YANG HARUS DIHINDARI:
+────────────────────────────────────────────────────────────────
+1. ❌ Langsung jumlahkan: 25 + 18 = 43 (SALAH - ada dobel!)
+   ✅ Harus kurangi irisan: 25 + 18 - 10 = 33
+
+2. ❌ Bingung "total" vs "hanya"
+   ✅ "25 siswa suka Mat" = TOTAL (termasuk yang suka keduanya)
+   ✅ "Hanya Mat" = 25 - 10 = 15
+
+3. ❌ Terburu-buru tidak gambar diagram
+   ✅ Selalu gambar Venn di kertas coret, lebih jelas!
+
+
+💡 RUMUS WAJIB HAFAL:
+────────────────────────────────────────────────────────────────
+2 Himpunan:  n(A ∪ B) = n(A) + n(B) - n(A ∩ B)
+
+3 Himpunan:  n(A ∪ B ∪ C) = n(A) + n(B) + n(C)
+                            - n(A ∩ B) - n(A ∩ C) - n(B ∩ C)
+                            + n(A ∩ B ∩ C)
+
+
+🎯 STRATEGI CEPAT:
+────────────────────────────────────────────────────────────────
+1. Tandai semua data (total, per himpunan, irisan)
+2. Gambar diagram Venn (mulai dari irisan tengah)
+3. Isi angka dari dalam ke luar
+4. Hitung yang ditanya
+5. VERIFIKASI: jumlahkan semua bagian = total
+
+
+📌 CHECKLIST SEBELUM JAWAB:
+────────────────────────────────────────────────────────────────
+□ Sudah kurangi irisan?
+□ Total = 40? (tidak lebih, tidak kurang)
+□ Tidak ada angka negatif?
+□ Logika masuk akal?
+
