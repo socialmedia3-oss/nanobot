@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savor Bistro — Makanan Sehat & Organik</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <span class="loader-leaf">🌿</span>
+            <p>Savor Bistro</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🌿</span>
+                <span class="logo-text">Savor <span class="logo-accent">Bistro</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Beranda</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#specials" class="nav-link">Spesial</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimoni</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#menu" class="btn btn-outline-nav">Lihat Menu</a>
+                <a href="#order" class="btn btn-primary-nav">Pesan Sekarang</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-up">
+                <span class="badge-dot"></span>
+                Restoran Organik #1 di Kota
+            </div>
+            <h1 class="hero-title animate-fade-up delay-1">
+                Nikmati <span class="text-gradient">Kelezatan Sehat</span><br>
+                dari Alam untuk Anda
+            </h1>
+            <p class="hero-subtitle animate-fade-up delay-2">
+                Setiap hidangan di Savor Bistro dibuat dengan bahan-bahan organik segar pilihan,
+                diracik oleh chef berpengalaman untuk memberikan pengalaman kuliner yang sehat dan tak terlupakan.
+            </p>
+            <div class="hero-cta animate-fade-up delay-3">
+                <a href="#order" class="btn btn-primary btn-lg">
+                    <span>🍽️</span> Pesan Sekarang
+                </a>
+                <a href="#menu" class="btn btn-outline btn-lg">
+                    <span>📋</span> Jelajahi Menu
+                </a>
+            </div>
+            <div class="hero-stats animate-fade-up delay-4">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">Organik</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Menu</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5000">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Pelanggan Puas</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll ke bawah</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-img-main">
+                        <div class="img-placeholder img-restaurant">
+                            <div class="placeholder-content">
+                                <span class="placeholder-emoji">🏪</span>
+                                <span>Interior Savor Bistro</span>
+                            </div>
+                        </div>
+                        <div class="about-badge-float">
+                            <span class="badge-year">2024</span>
+                            <span class="badge-text">Berdiri Sejak</span>
+                        </div>
+                    </div>
+                    <div class="about-img-secondary">
+                        <div class="img-placeholder img-chef">
+                            <div class="placeholder-content">
+                                <span class="placeholder-emoji">👨‍🍳</span>
+                                <span>Chef Kami</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">🌱 Tentang Kami</span>
+                    <h2 class="section-title">Dari Ladang Organik <br><span class="text-gradient">Langsung ke Meja Anda</span></h2>
+                    <p class="about-description">
+                        Savor Bistro lahir dari kecintaan kami terhadap makanan sehat dan berkelanjutan.
+                        Kami percaya bahwa makanan yang baik dimulai dari bahan yang baik — itulah mengapa
+                        setiap bahan yang kami gunakan berasal dari petani lokal yang menerapkan pertanian organik.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">🌿</div>
+                            <div>
+                                <h4>100% Organik</h4>
+                                <p>Bahan-bahan segar langsung dari pertanian organik bersertifikat</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">👨‍🍳</div>
+                            <div>
+                                <h4>Chef Berpengalaman</h4>
+                                <p>Tim chef profesional dengan pengalaman lebih dari 15 tahun</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">♻️</div>
+                            <div>
+                                <h4>Ramah Lingkungan</h4>
+                                <p>Kemasan biodegradable dan zero-waste kitchen policy</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">❤️</div>
+                            <div>
+                                <h4>Dibuat dengan Cinta</h4>
+                                <p>Setiap hidangan disiapkan dengan penuh perhatian dan kasih</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">🍽️ Menu Unggulan</span>
+                <h2 class="section-title">Hidangan Terfavorit <span class="text-gradient">Kami</span></h2>
+                <p class="section-subtitle">Dipilih dengan cermat dari bahan-bahan organik terbaik, setiap hidangan kami dirancang untuk memanjakan lidah sekaligus menyehatkan tubuh Anda.</p>
+            </div>
+
+            <!-- Menu Filter Tabs -->
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-filter="all">Semua</button>
+                <button class="menu-tab" data-filter="salad">Salad</button>
+                <button class="menu-tab" data-filter="bowl">Bowl</button>
+                <button class="menu-tab" data-filter="smoothie">Smoothie</button>
+                <button class="menu-tab" data-filter="main">Main Course</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-card" data-category="salad">
+                    <div class="menu-card-img">
+                        <div class="img-placeholder img-salad">
+                            <div class="placeholder-content">
+                                <span class="placeholder-emoji">🥗</span>
+                            </div>
+                        </div>
+                        <span class="menu-badge bestseller">Best Seller</span>
+                        <button class="menu-favorite" aria-label="Favorite">♡</button>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Garden Fresh Salad</h3>
+                            <span class="menu-price">Rp 65.000</span>
+                        </div>
+                        <p class="menu-desc">Campuran selada romaine, bayam baby, tomat ceri, alpukat, mentimun, dan kacang almond dengan dressing lemon tahini homemade.</p>
+                        <div class="menu-tags">
+                            <span class="tag tag-vegan">🌱 Vegan</span>
+                            <span class="tag tag-gf">Gluten Free</span>
+                        </div>
+                        <div class="menu-card-footer">
+                            <div class="menu-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(128)</span>
+                            </div>
+                            <button class="btn btn-add-cart">+ Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="menu-card" data-category="bowl">
+                    <div class="menu-card-img">
+                        <div class="img-placeholder img-smoothie-bowl">
+                            <div class="placeholder-content">
+                                <span class="placeholder-emoji">🫐</span>
+                            </div>
+                        </div>
+                        <span class="menu-badge popular">Popular</span>
+                        <button class="menu-favorite" aria-label="Favorite">♡</button>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Açaí Smoothie Bowl</h3>
+                            <span class="menu-price">Rp 78.000</span>
+                        </div>
+                        <p class="menu-desc">Smoothie açaí berry tebal dengan topping granola crunchy, pisang iris, blueberry segar, chia seed, dan madu organik.</p>
+                        <div class="menu-tags">
+                            <span class="tag tag-vegan">🌱 Vegan</span>
+                            <span class="tag tag-organic">Organik</span>
+                        </div>
+                        <div class="menu-card-footer">
+                            <div class="menu-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(95)</span>
+                            </div>
+                            <button class="btn btn-add-cart">+ Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="menu-card" data-category="smoothie">
+                    <div class="menu-card-img">
+                        <div class="img-placeholder img-green-smoothie">
+                            <div class="placeholder-content">
+                                <span class="placeholder-emoji">🥤</span>
+                            </div>
+                        </div>
+                        <span class="menu-badge new">Baru!</span>
+                        <button class="menu-favorite" aria-label="Favorite">♡</button>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Green Detox Smoothie</h3>
+                            <span class="menu-price">Rp 55.000</span>
+                        </div>
+                        <p class="menu-desc">Perpaduan kale segar, bayam, apel hijau, jahe, lemon, dan spirulina. Minuman detoks sempurna untuk memulai hari Anda.</p>
+                        <div class="menu-tags">
+                            <span class="tag tag-vegan">🌱 Vegan</span>
+                            <span class="tag tag-gf">Detox</span>
+                        </div>
+                        <div class="menu-card-footer">
+                            <div class="menu-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(67)</span>
+                            </div>
+                            <button class="btn btn-add-cart">+ Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="menu-card" data-category="main">
+                    <div class="menu-card-img">
+                        <div class="img-placeholder img-grain-bowl">
+                            <div class="placeholder-content">
+                                <span class="placeholder-emoji">🍛</span>
+                            </div>
+                        </div>
+                        <span class="menu-badge bestseller">Best Seller</span>
+                        <button class="menu-favorite" aria-label="Favorite">♡</button>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Quinoa Power Bowl</h3>
+                            <span class="menu-price">Rp 85.000</span>
+                        </div>
+                        <p class="menu-desc">Quinoa organik dengan roasted vegetables, edamame, wortel parut, hummus homemade, dan saus tahini lemon.</p>
+                        <div class="menu-tags">
+                            <span class="tag tag-vegan">🌱 Vegan</span>
+                            <span class="tag tag-organic">High Protein</span>
+                        </div>
+                        <div class="menu-card-footer">
+                            <div class="menu-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(142)</span>
+                            </div>
+                            <button class="btn btn-add-cart">+ Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 5 -->
+                <div class="menu-card" data-category="salad">
+                    <div class="menu-card-img">
+                        <div class="img-placeholder img-caesar">
+                            <div class="placeholder-content">
+                                <span class="placeholder-emoji">🥬</span>
+                            </div>
+                        </div>
+                        <button class="menu-favorite" aria-label="Favorite">♡</button>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Organic Caesar Salad</h3>
+                            <span class="menu-price">Rp 72.000</span>
+                        </div>
+                        <p class="menu-desc">Romaine lettuce organik dengan crouton whole grain, parmesan shaving, dan caesar dressing tanpa telur yang creamy.</p>
+                        <div class="menu-tags">
+                            <span class="tag tag-organic">Organik</span>
+                            <span class="tag tag-gf">Low Cal</span>
+                        </div>
+                        <div class="menu-card-footer">
+                            <div class="menu-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(88)</span>
+                            </div>
+                            <button class="btn btn-add-cart">+ Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 6 -->
+                <div class="menu-card" data-category="bowl">
+                    <div class="menu-card-img">
+                        <div class="img-placeholder img-mango-bowl">
+                            <div class="placeholder-content">
+                                <span class="placeholder-emoji">🥭</span>
+                            </div>
+                        </div>
+                        <span class="menu-badge popular">Popular</span>
+                        <button class="menu-favorite" aria-label="Favorite">♡</button>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Tropical Mango Bowl</h3>
+                            <span class="menu-price">Rp 72.000</span>
+                        </div>
+                        <p class="menu-desc">Mangga segar blend dengan pisang beku, topping kelapa parut, kiwi, granola oat, dan drizzle madu hutan asli.</p>
+                        <div class="menu-tags">
+                            <span class="tag tag-vegan">🌱 Vegan</span>
+                            <span class="tag tag-organic">Tropical</span>
+                        </div>
+                        <div class="menu-card-footer">
+                            <div class="menu-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(76)</span>
+                            </div>
+                            <button class="btn btn-add-cart">+ Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-cta text-center">
+                <a href="#order" class="btn btn-primary btn-lg">
+                    <span>📋</span> Lihat Menu Lengkap
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specials / Why Choose Us -->
+    <section class="specials" id="specials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">✨ Kenapa Savor Bistro?</span>
+                <h2 class="section-title">Yang Membuat Kami <span class="text-gradient">Istimewa</span></h2>
+            </div>
+            <div class="specials-grid">
+                <div class="special-card">
+                    <div class="special-icon">🌾</div>
+                    <h3>Farm to Table</h3>
+                    <p>Bahan baku langsung dari pertanian organik mitra kami, dipanen pagi hari dan tiba di dapur sebelum siang.</p>
+                </div>
+                <div class="special-card">
+                    <div class="special-icon">🔬</div>
+                    <h3>Nutrisi Terjamin</h3>
+                    <p>Setiap menu dirancang oleh ahli gizi untuk memastikan keseimbangan nutrisi yang optimal bagi tubuh Anda.</p>
+                </div>
+                <div class="special-card">
+                    <div class="special-icon">🚫</div>
+                    <h3>Tanpa Pengawet</h3>
+                    <p>Kami tidak menggunakan MSG, pewarna buatan, atau pengawet sintetis. Hanya bahan alami murni.</p>
+                </div>
+                <div class="special-card">
+                    <div class="special-icon">🏃</div>
+                    <h3>Pesan Antar Cepat</h3>
+                    <p>Layanan delivery dalam 30 menit untuk area sekitar. Makanan sehat sampai di rumah Anda dalam keadaan segar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Special Banner -->
+    <section class="daily-special">
+        <div class="container">
+            <div class="daily-special-card">
+                <div class="daily-special-content">
+                    <span class="daily-tag">🔥 Menu Spesial Hari Ini</span>
+                    <h2>Rainbow Buddha Bowl</h2>
+                    <p>Nasi merah organik, edamame, wortel ribbons, bit panggang, alpukat, dan micro greens dengan saus miso jahe. Tersedia terbatas hanya hari ini!</p>
+                    <div class="daily-price">
+                        <span class="price-old">Rp 95.000</span>
+                        <span class="price-new">Rp 75.000</span>
+                    </div>
+                    <a href="#order" class="btn btn-primary btn-lg">Pesan Sekarang</a>
+                </div>
+                <div class="daily-special-image">
+                    <div class="img-placeholder img-buddha-bowl">
+                        <div class="placeholder-content">
+                            <span class="placeholder-emoji">🥙</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">💬 Testimoni</span>
+                <h2 class="section-title">Apa Kata <span class="text-gradient">Pelanggan Kami</span></h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Smoothie bowl di sini luar biasa! Rasanya segar, porsinya pas, dan yang paling penting — sehat! Sudah jadi langganan setiap minggu."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>AS</span>
+                        </div>
+                        <div>
+                            <h4>Anisa Safitri</h4>
+                            <span>Pelanggan Setia</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card featured">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Savor Bistro mengubah cara saya memandang makanan sehat. Ternyata makanan organik bisa begitu lezat! Garden Fresh Salad mereka adalah yang terbaik."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>BR</span>
+                        </div>
+                        <div>
+                            <h4>Budi Raharjo</h4>
+                            <span>Food Blogger</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Tempatnya nyaman, pelayanannya ramah, dan makanannya... incredible! Quinoa Power Bowl jadi favorit keluarga kami sekarang."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>DW</span>
+                        </div>
+                        <div>
+                            <h4>Dewi Wulandari</h4>
+                            <span>Ibu Rumah Tangga</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order / CTA Section -->
+    <section class="order-section" id="order">
+        <div class="container">
+            <div class="order-grid">
+                <div class="order-content">
+                    <span class="section-tag">📱 Pemesanan</span>
+                    <h2 class="section-title">Siap Menikmati <span class="text-gradient">Kelezatan Sehat?</span></h2>
+                    <p>Pesan makanan favorit Anda sekarang! Tersedia dine-in, takeaway, dan delivery. Gratis ongkir untuk pemesanan pertama Anda.</p>
+
+                    <form class="order-form" id="orderForm">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">No. Telepon</label>
+                                <input type="tel" id="phone" placeholder="08xxxxxxxxxx" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Jumlah Tamu</label>
+                                <select id="guests">
+                                    <option value="1">1 Orang</option>
+                                    <option value="2" selected>2 Orang</option>
+                                    <option value="3">3 Orang</option>
+                                    <option value="4">4 Orang</option>
+                                    <option value="5">5+ Orang</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Tanggal</label>
+                                <input type="date" id="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Waktu</label>
+                                <input type="time" id="time" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="notes">Catatan Khusus</label>
+                            <textarea id="notes" placeholder="Alergi, preferensi meja, dll." rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg btn-full">
+                            🍽️ Reservasi Sekarang
+                        </button>
+                    </form>
+                </div>
+                <div class="order-info">
+                    <div class="info-card">
+                        <h3>📍 Lokasi</h3>
+                        <p>Jl. Hijau Organik No. 42<br>Jakarta Selatan, 12345</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🕐 Jam Operasional</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span>Senin - Jumat</span>
+                                <span>08:00 - 22:00</span>
+                            </div>
+                            <div class="hours-item">
+                                <span>Sabtu - Minggu</span>
+                                <span>07:00 - 23:00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <h3>📞 Hubungi Kami</h3>
+                        <p>Telepon: (021) 1234-5678<br>WhatsApp: 0812-3456-7890<br>Email: hello@savorbistro.id</p>
+                    </div>
+                    <div class="info-card social-card">
+                        <h3>Ikuti Kami</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Instagram">📸</a>
+                            <a href="#" class="social-link" aria-label="Facebook">👥</a>
+                            <a href="#" class="social-link" aria-label="TikTok">🎵</a>
+                            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon">🌿</span>
+                        <span class="logo-text">Savor <span class="logo-accent">Bistro</span></span>
+                    </a>
+                    <p>Menyajikan makanan sehat dan organik yang lezat untuk kehidupan yang lebih baik. Setiap gigitan adalah investasi untuk kesehatan Anda.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#menu">Salad</a></li>
+                        <li><a href="#menu">Smoothie Bowl</a></li>
+                        <li><a href="#menu">Main Course</a></li>
+                        <li><a href="#menu">Minuman</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Informasi</h4>
+                    <ul>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#specials">Keunggulan</a></li>
+                        <li><a href="#testimonials">Testimoni</a></li>
+                        <li><a href="#order">Reservasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Dapatkan info promo dan menu baru langsung di inbox Anda!</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Email Anda" required>
+                        <button type="submit" class="btn btn-primary">Langganan</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Savor Bistro. Semua hak dilindungi. Dibuat dengan 💚 untuk hidup sehat.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal">
+            <div class="modal-icon">✅</div>
+            <h3>Reservasi Berhasil!</h3>
+            <p>Terima kasih! Tim kami akan segera menghubungi Anda untuk konfirmasi reservasi.</p>
+            <button class="btn btn-primary" onclick="closeModal()">Tutup</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
